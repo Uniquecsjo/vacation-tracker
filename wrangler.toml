@@ -1,0 +1,17 @@
+name = "unique-vacation"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# After you create the database, replace the id below with the one
+# Cloudflare prints. The all-zero id is only for trying the site
+# on your own computer (npm run dev).
+[[d1_databases]]
+binding = "DB"
+database_name = "unique-vacation"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[dev]
+port = 8787
+local_protocol = "http"

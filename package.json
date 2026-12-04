@@ -1,0 +1,27 @@
+{
+  "name": "unique-vacation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "tsx --test test/**/*.test.ts",
+    "db:migrate:local": "wrangler d1 migrations apply unique-vacation --local -y",
+    "db:migrate": "wrangler d1 migrations apply unique-vacation --remote -y",
+    "seed:local": "tsx scripts/seed.ts --local",
+    "seed": "tsx scripts/seed.ts --remote",
+    "check": "tsx scripts/check.ts"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "hono": "^4.10.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.51.0",
+    "xlsx": "^0.18.5"
+  }
+}
