@@ -1,0 +1,8 @@
+# Copy this file to .dev.vars for `npm run dev` on your computer.
+# Do not commit .dev.vars. On Cloudflare these are secrets, not a file.
+
+ADMIN_EMAIL=javier@unique-cs.com
+ADMIN_NAME=Javier Ortega
+ADMIN_PASSWORD=choose-a-password-at-least-8-characters
+SESSION_SECRET=choose-a-long-random-string-at-least-32-characters
+SYNC_TOKEN=choose-another-long-random-string
